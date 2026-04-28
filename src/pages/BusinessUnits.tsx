@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { 
   Baby, 
+  Leaf,
   ChefHat, 
   ShieldCheck, 
   FlaskConical, 
@@ -22,7 +23,7 @@ export default function BusinessUnits() {
       title: t('businessUnitsPage.units.infant.title'),
       subtitle: t('businessUnitsPage.units.infant.subtitle'),
       desc: t('businessUnitsPage.units.infant.desc'),
-      icon: Baby,
+      icon: Leaf,
       color: "bg-blue-50",
       textColor: "text-blue-600",
       features: [
@@ -30,7 +31,7 @@ export default function BusinessUnits() {
         { title: t('businessUnitsPage.units.infant.f2.title'), desc: t('businessUnitsPage.units.infant.f2.desc') },
         { title: t('businessUnitsPage.units.infant.f3.title'), desc: t('businessUnitsPage.units.infant.f3.desc') }
       ],
-      image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800&h=600&auto=format&fit=crop",
+      image: "https://i.pinimg.com/1200x/c3/ba/8f/c3ba8ff721a07af6b1a102d758ddb49d.jpg",
       link: "/product/baby-snacks"
     },
     {
@@ -46,7 +47,7 @@ export default function BusinessUnits() {
         { title: t('businessUnitsPage.units.culinary.f2.title'), desc: t('businessUnitsPage.units.culinary.f2.desc') },
         { title: t('businessUnitsPage.units.culinary.f3.title'), desc: t('businessUnitsPage.units.culinary.f3.desc') }
       ],
-      image: "https://images.unsplash.com/photo-1612927601601-6638402228d8?q=80&w=800&h=600&auto=format&fit=crop",
+      image: "https://i.pinimg.com/1200x/2d/f1/1a/2df11aa5a962ec15b5e51dbc7b5042fa.jpg",
       link: "/product/culinary-noodles"
     }
   ];

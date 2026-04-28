@@ -3,13 +3,13 @@ import { Product } from "./types";
 export const products: Record<string, Product> = {
   "baby-snacks": {
     id: "baby-snacks",
-    name: "Baby & Toddler Snacks",
-    title: "Nutri-Bites Organic Series",
+    name: "Snack Modern Sehat",
+    title: "Seri Snack Modern Sehat",
     description: "Our Nutri-Bites series is meticulously crafted for the most delicate developmental stages. We prioritize clean labels, organic ingredients, and zero preservatives to ensure your little ones get only the best nutrition.",
-    category: "Baby Food",
-    heroImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuAPWAbPivdPeegCQuEQKi4etCaiNWOh76rXUp7K0FE7FuPmI39AmjGY4Ol2nlZSWwgRL1bcggCG1x5dVrx-YIrYH8q0gkgDIeBRFMo_qHRlrJpvYRmZMF1o9s4rJ-MOROGH_wvhRtJiSekhCr6rZ8XrSxZgUPM2edWVORBWXCtR4G7GDDxeQIZW3mIcW1prE9ZPxvl1vYuln9zvqxUSkvEpJ6hbmrZ_MJTru0ywdFKF8KArFGmgSKK_yiyNW_y7QAox8qWf9-Xps00",
+    category: "Snack Modern Sehat",
+    heroImage: "https://i.pinimg.com/736x/c3/ba/8f/c3ba8ff721a07af6b1a102d758ddb49d.jpg",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAPWAbPivdPeegCQuEQKi4etCaiNWOh76rXUp7K0FE7FuPmI39AmjGY4Ol2nlZSWwgRL1bcggCG1x5dVrx-YIrYH8q0gkgDIeBRFMo_qHRlrJpvYRmZMF1o9s4rJ-MOROGH_wvhRtJiSekhCr6rZ8XrSxZgUPM2edWVORBWXCtR4G7GDDxeQIZW3mIcW1prE9ZPxvl1vYuln9zvqxUSkvEpJ6hbmrZ_MJTru0ywdFKF8KArFGmgSKK_yiyNW_y7QAox8qWf9-Xps00",
+      "https://i.pinimg.com/736x/c3/ba/8f/c3ba8ff721a07af6b1a102d758ddb49d.jpg",
       "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1522836924445-4478bdeb860c?q=80&w=800&auto=format&fit=crop"
     ],
@@ -54,12 +54,12 @@ export const products: Record<string, Product> = {
   "culinary-noodles": {
     id: "culinary-noodles",
     name: "Culinary Noodle Products",
-    title: "Signature Craft Ramen & Egg Noodles",
+    title: "Culinary Noodle Products",
     description: "Designed for the demanding environment of professional kitchens, our noodles provide consistent bite, excellent broth retention, and high heat stability. We use premium flour blends to achieve the perfect 'koshi' (chewiness).",
     category: "Culinary",
-    heroImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuBdswIh9BAm-0hHK4sNF6TUj-AfAjaZ5PgmfroKbJ8CZdfs5HNRgKjww61Ii1BeiStRrmw8rfmKYumJxqEJSx7l81nEFguaDy5kBv8aELATCU4SgLqYjFgGebmBE3T05uACYFCiuE6KpXQW66T-zEGYFr1CQMrlLvRYTPSimq3UwOHWkJjYoGu_wFOWtQyo4X1OsRi5Ddr5h97ctMbeHsqrCd7oUu6NOmgGJBa8rvru0rImy0R7hcPebSI1ULBA5oNbsHMhazbLWSU",
+    heroImage: "https://i.pinimg.com/1200x/2d/f1/1a/2df11aa5a962ec15b5e51dbc7b5042fa.jpg",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBdswIh9BAm-0hHK4sNF6TUj-AfAjaZ5PgmfroKbJ8CZdfs5HNRgKjww61Ii1BeiStRrmw8rfmKYumJxqEJSx7l81nEFguaDy5kBv8aELATCU4SgLqYjFgGebmBE3T05uACYFCiuE6KpXQW66T-zEGYFr1CQMrlLvRYTPSimq3UwOHWkJjYoGu_wFOWtQyo4X1OsRi5Ddr5h97ctMbeHsqrCd7oUu6NOmgGJBa8rvru0rImy0R7hcPebSI1ULBA5oNbsHMhazbLWSU",
+      "https://i.pinimg.com/1200x/2d/f1/1a/2df11aa5a962ec15b5e51dbc7b5042fa.jpg",
       "https://images.unsplash.com/photo-1552611052-33e04de081de?q=80&w=800&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1591814468924-cafb19736f54?q=80&w=800&auto=format&fit=crop"
     ],
@@ -102,14 +102,14 @@ export const products: Record<string, Product> = {
   "city-mie-ketoprak": {
     id: "city-mie-ketoprak",
     name: "City Mie Ketoprak",
-    title: "Best Seller: City Mie Ketoprak Fusion",
-    description: "Our #1 best-selling product. City Mie Ketoprak is a revolutionary fusion that brings together the rich, earthy flavors of traditional Jakarta Ketoprak with the refined texture of artisanal Japanese-style noodles. Approved and highly recommended by elite culinary masters.",
+    title: "Best Seller: City Mie Ketoprak",
+    description: "Our #1 best-selling product. City Mie Ketoprak is a revolutionary dish that brings together the rich, earthy flavors of traditional Jakarta Ketoprak with the refined texture of artisanal Japanese-style noodles. Approved and highly recommended by elite culinary masters.",
     category: "Culinary",
-    heroImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuBdswIh9BAm-0hHK4sNF6TUj-AfAjaZ5PgmfroKbJ8CZdfs5HNRgKjww61Ii1BeiStRrmw8rfmKYumJxqEJSx7l81nEFguaDy5kBv8aELATCU4SgLqYjFgGebmBE3T05uACYFCiuE6KpXQW66T-zEGYFr1CQMrlLvRYTPSimq3UwOHWkJjYoGu_wFOWtQyo4X1OsRi5Ddr5h97ctMbeHsqrCd7oUu6NOmgGJBa8rvru0rImy0R7hcPebSI1ULBA5oNbsHMhazbLWSU",
+    heroImage: "https://i.pinimg.com/1200x/32/a5/18/32a5186fa8d2c6a06390913c858112da.jpg",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBdswIh9BAm-0hHK4sNF6TUj-AfAjaZ5PgmfroKbJ8CZdfs5HNRgKjww61Ii1BeiStRrmw8rfmKYumJxqEJSx7l81nEFguaDy5kBv8aELATCU4SgLqYjFgGebmBE3T05uACYFCiuE6KpXQW66T-zEGYFr1CQMrlLvRYTPSimq3UwOHWkJjYoGu_wFOWtQyo4X1OsRi5Ddr5h97ctMbeHsqrCd7oUu6NOmgGJBa8rvru0rImy0R7hcPebSI1ULBA5oNbsHMhazbLWSU",
-      "https://images.unsplash.com/photo-1555126634-323283e090fa?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=800&auto=format&fit=crop"
+      "https://i.pinimg.com/1200x/32/a5/18/32a5186fa8d2c6a06390913c858112da.jpg",
+      "https://i.pinimg.com/1200x/6c/bf/b1/6cbfb19d976b40c8190e43f8fc81591f.jpg",
+      "https://i.pinimg.com/1200x/7a/5a/f5/7a5af557ed370259c03a409443be8324.jpg"
     ],
     ingredients: [
       "Artisanal Semi-Thick Wheat Noodles",
@@ -142,7 +142,7 @@ export const products: Record<string, Product> = {
       {
         name: "Food Critic Journal",
         role: "Editorial Team",
-        content: "A daring fusion that actually works. City Mie Ketoprak has redefined what 'industrial' food can taste like. It's high culinary art in a scalable format.",
+        content: "A daring creation that actually works. City Mie Ketoprak has redefined what 'industrial' food can taste like. It's high culinary art in a scalable format.",
         avatar: "https://i.pravatar.cc/150?u=journal"
       }
     ]

@@ -14,38 +14,14 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
-const jobs = [
-  {
-    id: 1,
-    title: "Food Scientist (R&D)",
-    type: "Full-time",
-    location: "Jakarta HQ / Laboratory",
-    desc: "Lead our sensory research lab to develop the next generation of 'Infant-Standard' snacks and industrial noodle profiles. Requires background in food engineering.",
-    department: "R&D",
-    requirements: ["Masters in Food Science", "3+ years in product development", "Expertise in sensory analysis"]
-  },
-  {
-    id: 2,
-    title: "Operations Manager",
-    type: "Full-time",
-    location: "Jakarta HQ / Industrial Site",
-    desc: "Oversee global supply chain logistics and manufacturing efficiency at our primary production facility. Driving the scale-up of our industrial B2B lines.",
-    department: "Operations",
-    requirements: ["Operations Management degree", "Supply chain expertise", "Experience with ISO/HACCP"]
-  },
-  {
-    id: 3,
-    title: "Marketing Specialist",
-    type: "Hybrid",
-    location: "Jakarta / Remote",
-    desc: "Drive brand positioning for our infant nutrition lines and manage strategic partnerships with regional F&B consultants.",
-    department: "Marketing",
-    requirements: ["Brand management experience", "Digital marketing proficiency", "Strong communication skills"]
-  }
-];
+
 
 export default function Careers() {
+  const { t } = useTranslation();
+  const jobs = t('careersPage.jobs', { returnObjects: true }) as Array<any>;
+
   const [searchQuery, setSearchQuery] = useState("");
 
   const filteredJobs = jobs.filter(job => 
@@ -64,11 +40,11 @@ export default function Careers() {
             animate={{ opacity: 1, y: 0 }}
           >
             <h1 className="text-3xl md:text-6xl font-black text-white mb-6 tracking-tight leading-tight">
-              Build the Future of <br/>
-              <span className="text-brand-red">Sustainable Nutrition.</span>
+              {t('careersPage.hero.title')} <br/>
+              <span className="text-brand-red">{t('careersPage.hero.titleSpan')}</span>
             </h1>
             <p className="text-white/70 text-sm md:text-xl font-medium max-w-xl leading-relaxed">
-              Join a team where industrial engineering meets artisanal culinary art. We're looking for thinkers, makers, and innovators.
+              {t('careersPage.hero.subtitle')}
             </p>
           </motion.div>
           <motion.div
@@ -92,9 +68,9 @@ export default function Careers() {
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6 md:px-8">
           <div className="text-center mb-12 md:mb-16">
-            <h2 className="text-2xl md:text-4xl font-black text-on-background mb-4">Our Culture</h2>
+            <h2 className="text-2xl md:text-4xl font-black text-on-background mb-4">{t('careersPage.culture.title')}</h2>
             <p className="text-secondary max-w-2xl mx-auto text-sm md:text-base">
-              At Kusuma Food, we foster an environment of radical transparency, scientific curiosity, and culinary passion.
+              {t('careersPage.culture.subtitle')}
             </p>
           </div>
           <motion.div 
@@ -115,18 +91,18 @@ export default function Careers() {
             {[
               { 
                 icon: Rocket, 
-                title: "Innovation-First", 
-                desc: "We encourage 'safe-to-fail' experimentation in our labs to push the boundaries of texture and flavor." 
+                title: t('careersPage.culture.c1.title'), 
+                desc: t('careersPage.culture.c1.desc') 
               },
               { 
                 icon: Users, 
-                title: "Radical Inclusion", 
-                desc: "Great ideas can come from any department. We maintain a flat structure to promote open dialogue." 
+                title: t('careersPage.culture.c2.title'), 
+                desc: t('careersPage.culture.c2.desc') 
               },
               { 
                 icon: Heart, 
-                title: "Purpose-Driven", 
-                desc: "Everything we build supports global nutritional health, from early childhood to industrial kitchens." 
+                title: t('careersPage.culture.c3.title'), 
+                desc: t('careersPage.culture.c3.desc') 
               }
             ].map((item, i) => (
               <motion.div 
@@ -155,9 +131,9 @@ export default function Careers() {
           <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
             <div className="max-w-xl w-full text-left">
               <div className="flex items-center gap-2 text-brand-red font-black uppercase tracking-widest text-[10px] md:text-xs mb-4">
-                 <Briefcase size={16} /> Opportunity Nexus
+                 <Briefcase size={16} /> {t('careersPage.openings.tag')}
               </div>
-              <h2 className="text-2xl md:text-4xl font-black text-on-background tracking-tight">Open Positions</h2>
+              <h2 className="text-2xl md:text-4xl font-black text-on-background tracking-tight">{t('careersPage.openings.title')}</h2>
             </div>
             
             {/* Search Bar */}
@@ -165,7 +141,7 @@ export default function Careers() {
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
               <input 
                 type="text" 
-                placeholder="Search positions..."
+                placeholder={t('careersPage.openings.searchPlaceholder')}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full bg-white border border-gray-100 rounded-xl px-12 py-3 md:py-4 text-sm focus:outline-none focus:border-brand-red focus:ring-4 focus:ring-brand-red/5 transition-all shadow-sm"
@@ -220,7 +196,7 @@ export default function Careers() {
                       </div>
                       <div className="flex flex-col md:flex-row items-center shrink-0">
                         <button className="w-full md:w-auto bg-on-background text-white px-8 md:px-10 py-4 rounded-xl font-black text-sm flex items-center justify-center gap-3 hover:translate-y-[-2px] hover:shadow-xl transition-all shadow-lg active:scale-95 group-hover:bg-brand-red shadow-brand-red/5">
-                          Apply Now <ArrowRight size={18} />
+                          {t('careersPage.openings.applyNow')} <ArrowRight size={18} />
                         </button>
                       </div>
                     </div>
@@ -235,13 +211,13 @@ export default function Careers() {
                   <div className="w-20 h-20 bg-gray-50 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Search className="text-gray-300" size={32} />
                   </div>
-                  <h4 className="text-lg font-bold text-on-background mb-2">No matching positions found</h4>
-                  <p className="text-secondary text-sm mb-8">Try adjusting your search criteria or join our talent pool for future updates.</p>
+                  <h4 className="text-lg font-bold text-on-background mb-2">{t('careersPage.openings.noMatch')}</h4>
+                  <p className="text-secondary text-sm mb-8">{t('careersPage.openings.noMatchDesc')}</p>
                   <button 
                     onClick={() => setSearchQuery("")}
                     className="text-brand-red font-bold text-sm hover:underline"
                   >
-                    Clear Search
+                    {t('careersPage.openings.clearSearch')}
                   </button>
                 </motion.div>
               )}
@@ -250,13 +226,13 @@ export default function Careers() {
 
           <motion.div className="mt-12 text-center p-12 bg-white/50 backdrop-blur-sm rounded-3xl border border-gray-100 flex flex-col items-center">
              <div className="flex items-center gap-1 text-primary font-bold text-sm mb-4">
-                <Coffee size={18} /> None of these fit?
+                <Coffee size={18} /> {t('careersPage.openings.noneFit')}
              </div>
              <p className="text-secondary text-sm mb-8 max-w-md mx-auto">
-               We're always looking for exceptional talent to join our industrial nutrition revolution. Join our talent pool to be notified of new openings.
+               {t('careersPage.openings.poolDesc')}
              </p>
              <button className="bg-brand-red text-white py-3 px-12 rounded-lg font-bold text-sm hover:brightness-110 transition-all shadow-lg">
-                Join our Talent Pool
+                {t('careersPage.openings.joinPool')}
              </button>
           </motion.div>
         </div>
@@ -270,7 +246,7 @@ export default function Careers() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-2xl md:text-4xl font-black text-on-background mb-8 tracking-tight">Beyond the Salary</h2>
+            <h2 className="text-2xl md:text-4xl font-black text-on-background mb-8 tracking-tight">{t('careersPage.benefits.title')}</h2>
             <div className="space-y-4 md:space-y-6">
               {[
                 "Comprehensive Health & Wellness Coverage",
@@ -293,12 +269,12 @@ export default function Careers() {
             className="bg-on-background p-8 md:p-12 rounded-3xl text-white relative overflow-hidden shadow-2xl"
           >
             <div className="relative z-10">
-              <h3 className="text-xl md:text-2xl font-black mb-6 italic leading-relaxed">"Working here is like being in a culinary rocket ship."</h3>
+              <h3 className="text-xl md:text-2xl font-black mb-6 italic leading-relaxed">{t('careersPage.benefits.quote')}</h3>
               <p className="text-white/50 text-sm mb-8 font-medium">
-                - Senior Product Engineer, R&D Department
+                {t('careersPage.benefits.quoteAuthor')}
               </p>
               <Link to="/about" className="inline-flex items-center gap-2 text-brand-red font-black text-sm hover:translate-x-1 transition-transform">
-                Meet the Leadership Team <ArrowRight size={18} />
+                {t('careersPage.benefits.meetTeam')} <ArrowRight size={18} />
               </Link>
             </div>
             <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand-red/10 rounded-full blur-3xl"></div>

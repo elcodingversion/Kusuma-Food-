@@ -191,11 +191,16 @@ export default function Contact() {
 
       {/* Map Placeholder */}
       <section className="h-[400px] bg-gray-100 relative overflow-hidden">
-        <div className="absolute inset-0 grayscale flex items-center justify-center">
-           <div className="text-center">
-             <MapPin size={48} className="text-gray-300 mx-auto mb-4" />
-             <div className="text-sm font-bold text-gray-400 uppercase tracking-widest">{t('contactPage.map.placeholder')}</div>
-           </div>
+        <div className="absolute inset-0 grayscale hover:grayscale-0 transition-all duration-700">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126914.73351917734!2d106.74542368940801!3d-6.229728103362141!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x100c5e82dd4b820!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+            width="100%" 
+            height="100%" 
+            style={{ border: 0 }} 
+            allowFullScreen={false} 
+            loading="lazy" 
+            referrerPolicy="no-referrer-when-downgrade"
+          />
         </div>
         <div className="absolute top-8 left-8 bg-white p-6 rounded-2xl soft-shadow border border-gray-100 max-w-xs">
            <h4 className="font-bold text-on-background mb-2">{t('contactPage.map.visit')}</h4>

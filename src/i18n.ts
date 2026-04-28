@@ -32,7 +32,7 @@ const resources = {
         about: {
           tag: 'Our Heritage',
           title: 'Professional Culinary Overview',
-          p1: 'Kusuma Food is a food industry entity focusing on high-quality baby snacks (CV Kusuma Food Indonesia) and flavorful noodle products for culinary businesses.',
+          p1: 'Kusuma Food is a food industry entity focusing on high-quality modern healthy snacks (CV Kusuma Food Indonesia) and flavorful noodle products for culinary businesses.',
           p2: 'Our dual expertise allows us to maintain the highest safety standards for infant nutrition while pushing the boundaries of flavor and texture in the professional F&B sector.'
         },
         business: {
@@ -40,7 +40,7 @@ const resources = {
           subtitle: 'Scalable manufacturing precision for diverse consumer landscapes.',
           viewDetail: 'View Detail Units',
           baby: {
-            title: 'Baby & Toddler Snacks',
+            title: 'Modern Healthy Snacks',
             desc: 'Safe, nutritious, and health-focused formulations designed for the most critical stages of early development.',
             organic: 'Organic Sourcing',
             zero: 'Zero Preservatives',
@@ -67,8 +67,17 @@ const resources = {
           title: 'Featured Portfolio',
           viewAll: 'View Full Catalog',
           noodleTitle: 'Signature Craft Noodles',
-          babyTitle: 'Nutri-Bites Organic Series',
+          babyTitle: 'Modern Healthy Snack Series',
           retailTitle: 'Industrial City Mie Pack'
+        },
+        industryRole: {
+          tag: 'Value Chain',
+          title: 'Our Strategic Industry Role',
+          roles: [
+            { step: '01', title: 'Manufacturer', desc: 'Advanced production facilities with global quality certification and high-volume capacity.' },
+            { step: '02', title: 'Distributor & Supplier', desc: 'Reliable logistic networks ensuring product freshness and on-time delivery worldwide.' },
+            { step: '03', title: 'Industry Contributor', desc: 'Driving innovation through scientific R&D and sustainable food production practices.' }
+          ]
         },
         credibility: {
           qTitle: 'Quality Standards',
@@ -105,7 +114,7 @@ const resources = {
         },
         milestones: {
           m1: { title: 'Inception', desc: 'Kusuma Food established as a local culinary research lab.' },
-          m2: { title: 'Baby Food Division', desc: 'Launched CV Kusuma Food Indonesia focusing on infant nutrition.' },
+          m2: { title: 'Modern Healthy Snack Division', desc: 'Launched CV Kusuma Food Indonesia focusing on modern healthy snacks.' },
           m3: { title: 'Industrial Pivot', desc: 'Expanded production to industrial-grade noodle solutions for B2B.' },
           m4: { title: 'Regional Expansion', desc: 'First international export and specialized F&B partnerships.' },
           m5: { title: 'Innovation Hub', desc: 'Established current HQ with state-of-the-art R&D facilities.' }
@@ -143,7 +152,7 @@ const resources = {
       },
       catalog: {
         title: 'Full Product Catalog',
-        subtitle: 'Explore our complete range of premium nutrition and culinary solutions, from organic baby snacks to industrial-grade noodle products.',
+        subtitle: 'Explore our complete range of premium nutrition and culinary solutions, from modern healthy snacks to industrial-grade noodle products.',
         searchPlaceholder: 'Search products...',
         filterLabel: 'Filter:',
         noProducts: {
@@ -163,13 +172,14 @@ const resources = {
       products: {
         categories: {
           all: 'All',
-          baby: 'Baby Food',
+          baby: 'Snack Modern Sehat',
           culinary: 'Culinary'
         },
         'baby-snacks': {
-          name: 'Baby & Toddler Snacks',
-          title: 'Nutri-Bites Organic Series',
-          description: 'Our Nutri-Bites series is meticulously crafted for the most delicate developmental stages. We prioritize clean labels, organic ingredients, and zero preservatives to ensure your little ones get only the best nutrition.',
+                    testimonials: ['Kusuma\'s modern healthy snacks are a game-changer. The ingredient profile is exceptionally clean, and the texture is perfect for self-feeding development.', 'My toddler loves these! I feel so much better knowing there\'s no added sugar or artificial junk. Highly recommended.'],
+          name: 'Modern Healthy Snacks',
+          title: 'Modern Healthy Snack Series',
+          description: 'Our Modern Healthy Snack series is meticulously crafted for the most delicate developmental stages. We prioritize clean labels, organic ingredients, and zero preservatives to ensure your little ones get only the best nutrition.',
           ingredients: [
             'Organic Brown Rice',
             'Organic Sweet Potato',
@@ -195,8 +205,9 @@ const resources = {
           ]
         },
         'culinary-noodles': {
+                    testimonials: ['Consistency is everything in a high-volume restaurant. Kusuma\'s noodles deliver the same perfect texture every single time. Remarkable quality control.', 'The broth absorption characteristics of these noodles are superior to any industrial brand I\'ve tested. A must-have for professional ramen shops.'],
           name: 'Culinary Noodle Products',
-          title: 'Signature Craft Ramen & Egg Noodles',
+          title: 'Culinary Noodle Products',
           description: 'Designed for the demanding environment of professional kitchens, our noodles provide consistent bite, excellent broth retention, and high heat stability. We use premium flour blends to achieve the perfect "koshi" (chewiness).',
           ingredients: [
             'Premium High-Protein Wheat Flour',
@@ -221,9 +232,10 @@ const resources = {
           ]
         },
         'city-mie-ketoprak': {
+                    testimonials: ['The balance of the peanut reduction with the alkaline noodle bite is masterclass. It honors the Jakarta roots while meeting Tokyo standards. Truly an \'Approved Special\' creation.', 'A daring creation that actually works. City Mie Ketoprak has redefined what \'industrial\' food can taste like. It\'s high culinary art in a scalable format.'],
           name: 'City Mie Ketoprak',
-          title: 'Best Seller: City Mie Ketoprak Fusion',
-          description: 'Our #1 best-selling product. City Mie Ketoprak is a revolutionary fusion that brings together the rich, earthy flavors of traditional Jakarta Ketoprak with the refined texture of artisanal Japanese-style noodles. Approved and highly recommended by elite culinary masters.',
+          title: 'Best Seller: City Mie Ketoprak',
+          description: 'Our #1 best-selling product. City Mie Ketoprak is a revolutionary dish that brings together the rich, earthy flavors of traditional Jakarta Ketoprak with the refined texture of artisanal Japanese-style noodles. Approved and highly recommended by elite culinary masters.',
           ingredients: [
             'Artisanal Semi-Thick Wheat Noodles',
             'Kusuma Signature Peanut Reduction',
@@ -264,6 +276,13 @@ const resources = {
         namePlaceholder: 'e.g. Sarah Miller',
         submitReview: 'Submit Review',
         verified: 'Verified',
+        reviewsLabel: '(24 reviews)',
+        verifiedLabel: 'Verified Partner',
+        reviewsList: [
+          { name: "Dr. Amanda Wick", date: "2 days ago", rating: 5, comment: "As a pediatrician, I'm extremely picky about baby snacks. Kusuma Food's commitment to low sodium and organic ingredients is industry-leading. My own kids love the texture!", verified: true },
+          { name: "Liam Henderson", date: "1 week ago", rating: 5, comment: "The precision in their manufacturing is evident. Every pack delivers consistent taste and high nutritional value. Highly recommended for busy parents.", verified: true },
+          { name: "Sophie Chen", date: "2 weeks ago", rating: 4, comment: "Really impressed with the packaging quality and the prompt delivery. The ingredients list is clean, which is my top priority.", verified: false }
+        ],
         showMore: 'Show More Reviews',
         nutritionalFacts: 'Nutritional Facts',
         dailyValueNote: '* Daily values may vary based on your individual needs.',
@@ -299,7 +318,7 @@ const resources = {
           placeholderMessage: 'Tell us about your project or inquiry...',
           types: {
             industrial: 'Industrial Partnership',
-            baby: 'Baby Food Distribution',
+            baby: 'Modern Healthy Snacks Distribution',
             media: 'Media & PR',
             career: 'Career Inquiry'
           },
@@ -312,6 +331,100 @@ const resources = {
           schedule: 'Schedule Tour'
         }
       },
+      industryPage: {
+        hero: {
+          tag: 'Global Industrial Impact',
+          title: 'Powering the Global',
+          titleSpan: 'Food Supply Chain.',
+          subtitle: 'Kusuma Food operates at the nexus of high-volume efficiency and rigorous safety standards, serving as a primary engine for regional and international food service.'
+        },
+        stats: {
+          s1: { label: 'Daily Output', value: '50+ Tons' },
+          s2: { label: 'Export Markets', value: '12 Countries' },
+          s3: { label: 'B2B Partners', value: '200+' },
+          s4: { label: 'Quality Pass Rate', value: '99.9%' }
+        },
+        manufacturing: {
+          tag: 'Advanced Manufacturing',
+          title: 'Scalable Production Logic',
+          desc: 'Our facilities represent the pinnacle of modern food engineering. We utilize automated production lines that ensure consistency in every batch, whether it\'s organic puffs for infants or artisanal-style noodles for high-volume ramen shops.',
+          certs: [
+            'ISO 22000 Certified',
+            'HACCP Safety Standards',
+            'Halal Assurance System',
+            'GMP (Good Manufacturing Practices)'
+          ]
+        },
+        logistics: {
+          title: 'The Global Distribution Nexus',
+          l1: { title: 'Cold Chain Logistics', desc: 'Equipped with state-of-the-art temperature monitoring to ensure textural integrity from factory to kitchen.' },
+          l2: { title: 'Domestic Network', desc: 'A wide-reaching distribution network covering all major industrial districts and culinary hubs.' },
+          l3: { title: 'Rapid Response', desc: 'Just-in-time delivery systems designed for the fast-paced environment of professional F&B.' }
+        },
+        rd: {
+          innovation: {
+            title: 'Innovation & R&D',
+            desc: 'Our food scientists constantly analyze moisture retention, protein binding, and sensory experience. This ensures that our industrial noodles stay \'al dente\' even in high-heat transport scenarios.',
+            f1: 'Texture Engineering',
+            f2: 'Flavor Encapsulation'
+          },
+          sustainability: {
+            title: 'Sustainability Commitment',
+            desc: 'We are transitioning our manufacturing plants to solar-hybrid systems and implementing zero-waste circular loops for our wheat processing by-products.',
+            s1: 'Carbon Footprint',
+            s2: 'Organic Sourcing'
+          }
+        },
+        cta: {
+          title: 'Elevate Your Food Business.',
+          viewPortfolio: 'View Product Portfolio',
+          inquire: 'Inquire for Partnership'
+        }
+      },
+      careersPage: {
+        jobs: [
+          { id: 1, title: "Food Scientist (R&D)", type: "Full-time", location: "Jakarta HQ / Laboratory", desc: "Lead our sensory research lab to develop the next generation of 'Infant-Standard' snacks and industrial noodle profiles. Requires background in food engineering.", department: "R&D", requirements: ["Masters in Food Science", "3+ years in product development", "Expertise in sensory analysis"] },
+          { id: 2, title: "Operations Manager", type: "Full-time", location: "Jakarta HQ / Industrial Site", desc: "Oversee global supply chain logistics and manufacturing efficiency at our primary production facility. Driving the scale-up of our industrial B2B lines.", department: "Operations", requirements: ["Operations Management degree", "Supply chain expertise", "Experience with ISO/HACCP"] },
+          { id: 3, title: "Marketing Specialist", type: "Hybrid", location: "Jakarta / Remote", desc: "Drive brand positioning for our infant nutrition lines and manage strategic partnerships with regional F&B consultants.", department: "Marketing", requirements: ["Brand management experience", "Digital marketing proficiency", "Strong communication skills"] }
+        ],
+        hero: {
+          title: 'Build the Future of',
+          titleSpan: 'Sustainable Nutrition.',
+          subtitle: 'Join a team where industrial engineering meets artisanal culinary art. We\'re looking for thinkers, makers, and innovators.'
+        },
+        culture: {
+          title: 'Our Culture',
+          subtitle: 'At Kusuma Food, we foster an environment of radical transparency, scientific curiosity, and culinary passion.',
+          c1: { title: 'Innovation-First', desc: 'We encourage \'safe-to-fail\' experimentation in our labs to push the boundaries of texture and flavor.' },
+          c2: { title: 'Radical Inclusion', desc: 'Great ideas can come from any department. We maintain a flat structure to promote open dialogue.' },
+          c3: { title: 'Purpose-Driven', desc: 'Everything we build supports global nutritional health, from early childhood to industrial kitchens.' }
+        },
+        openings: {
+          tag: 'Opportunity Nexus',
+          title: 'Open Positions',
+          searchPlaceholder: 'Search positions...',
+          applyNow: 'Apply Now',
+          noMatch: 'No matching positions found',
+          noMatchDesc: 'Try adjusting your search criteria or join our talent pool for future updates.',
+          clearSearch: 'Clear Search',
+          noneFit: 'None of these fit?',
+          poolDesc: 'We\'re always looking for exceptional talent to join our industrial nutrition revolution. Join our talent pool to be notified of new openings.',
+          joinPool: 'Join our Talent Pool'
+        },
+        benefits: {
+          title: 'Beyond the Salary',
+          items: [
+            'Comprehensive Health & Wellness Coverage',
+            'Professional Development & Education Stipends',
+            'State-of-the-art Test Kitchen Access',
+            'Flexible Working Hours & Hybrid Models',
+            'Annual Team Innovation Retreats'
+          ],
+          quote: '"Working here is like being in a culinary rocket ship."',
+          quoteAuthor: '- Senior Product Engineer, R&D Department',
+          meetTeam: 'Meet the Leadership Team'
+        }
+      },
       businessUnitsPage: {
         hero: {
           title: 'Our Core Specializations',
@@ -319,7 +432,7 @@ const resources = {
         },
         units: {
           infant: {
-            title: 'Infant Nutrition Division',
+            title: 'Healthy Modern Snack Division',
             subtitle: 'Safety-First Development',
             desc: 'CV Kusuma Food Indonesia specializes in the creation of organic, nutrient-dense snacks for infants and toddlers. Our approach is medical-grade, ensuring every bite supports healthy growth milestones.',
             f1: { title: 'Organic Sourcing', desc: '100% pesticide-free grains and fruits.' },
@@ -346,7 +459,7 @@ const resources = {
         },
         synergy: {
           title: 'Cross-Unit Synergy',
-          desc: 'While our units serve vastly different audiences, they share a common R&D core. The safety protocols we develop for baby food inform our industrial handling, while the culinary innovations in our noodle division allow us to create more flavorful, naturally-sourced snacks for children.',
+          desc: 'While our units serve vastly different audiences, they share a common R&D core. The safety protocols we develop for modern healthy snacks inform our industrial handling, while the culinary innovations in our noodle division allow us to create more flavorful, naturally-sourced snacks for children.',
           storyBtn: 'Our Manufacturing Story',
           b2bBtn: 'B2B Inquiry'
         }
@@ -367,7 +480,7 @@ const resources = {
       },
       hero: {
         title: 'Rekayasa Nutrisi untuk Generasi Mendatang.',
-        subtitle: 'Dari camilan bayi standar medis hingga basis kuliner industri performa tinggi. Kami mendefinisikan tolok ukur keamanan dan skala.',
+        subtitle: 'Dari snack modern sehat standar medis hingga basis kuliner industri performa tinggi. Kami mendefinisikan tolok ukur keamanan dan skala.',
         explore: 'Jelajahi Produk',
         story: 'Kisah Produksi Kami'
       },
@@ -382,7 +495,7 @@ const resources = {
         about: {
           tag: 'Warisan Kami',
           title: 'Ikhtisar Kuliner Profesional',
-          p1: 'Kusuma Food adalah entitas industri makanan yang berfokus pada camilan bayi berkualitas tinggi (CV Kusuma Food Indonesia) dan produk mi yang kaya rasa untuk bisnis kuliner.',
+          p1: 'Kusuma Food adalah entitas industri makanan yang berfokus pada snack modern sehat berkualitas tinggi (CV Kusuma Food Indonesia) dan produk mi yang kaya rasa untuk bisnis kuliner.',
           p2: 'Keahlian ganda kami memungkinkan kami mempertahankan standar keamanan tertinggi untuk nutrisi bayi sambil mendorong batasan rasa dan tekstur di sektor F&B profesional.'
         },
         business: {
@@ -390,7 +503,7 @@ const resources = {
           subtitle: 'Presisi manufaktur yang dapat diskalakan untuk lanskap konsumen yang beragam.',
           viewDetail: 'Lihat Detail Unit',
           baby: {
-            title: 'Camilan Bayi & Balita',
+            title: 'Snack Modern Sehat',
             desc: 'Formulasi yang aman, bergizi, dan fokus pada kesehatan yang dirancang untuk tahap paling kritis dalam perkembangan dini.',
             organic: 'Sumber Organik',
             zero: 'Tanpa Bahan Pengawet',
@@ -421,8 +534,17 @@ const resources = {
           title: 'Portofolio Pilihan',
           viewAll: 'Lihat Katalog Lengkap',
           noodleTitle: 'Mi Kriya Khas',
-          babyTitle: 'Seri Organik Nutri-Bites',
+          babyTitle: 'Seri Snack Modern Sehat',
           retailTitle: 'Kemasan Mi Kota Industri'
+        },
+        industryRole: {
+          tag: 'Rantai Nilai',
+          title: 'Peran Strategis Industri Kami',
+          roles: [
+            { step: '01', title: 'Produsen', desc: 'Fasilitas produksi canggih dengan sertifikasi kualitas global dan kapasitas bervolume tinggi.' },
+            { step: '02', title: 'Distributor & Pemasok', desc: 'Jaringan logistik andal yang memastikan kesegaran produk dan pengiriman tepat waktu di seluruh dunia.' },
+            { step: '03', title: 'Kontributor Industri', desc: 'Mendorong inovasi melalui Litbang (R&D) ilmiah dan praktik produksi makanan berkelanjutan.' }
+          ]
         },
         credibility: {
           qTitle: 'Standar Kualitas',
@@ -454,12 +576,12 @@ const resources = {
         history: {
           tag: 'Sejarah Kami',
           title: 'Dari Akar Lokal ke Standar Global',
-          p1: 'Kusuma Food bermula dengan satu fokus utama: menjembatani kesenjangan antara produksi pangan bervolume tinggi dan kualitas artisanal. Kami menyadari bahwa sektor pangan industri sering mengorbankan rasa demi skala, dan sektor nutrisi bayi seringkali kurang dalam inovasi kuliner modern.',
-          p2: 'Dengan mendirikan CV Kusuma Food Indonesia, kami memelopori proses manufaktur yang mengutamakan keselamatan untuk camilan bayi dan balita yang tidak mengorbankan integritas nutrisi.'
+          p1: 'Kusuma Food bermula dengan satu fokus utama: menjembatani kesenjangan antara produksi pangan bervolume tinggi dan kualitas artisanal. Kami menyadari bahwa sektor pangan industri sering mengorbankan rasa demi skala, dan sektor snack modern sehat seringkali kurang dalam inovasi kuliner modern.',
+          p2: 'Dengan mendirikan CV Kusuma Food Indonesia, kami memelopori proses manufaktur yang mengutamakan keselamatan untuk snack modern sehat yang tidak mengorbankan integritas nutrisi.'
         },
         milestones: {
           m1: { title: 'Awal Mula', desc: 'Kusuma Food didirikan sebagai laboratorium riset kuliner lokal.' },
-          m2: { title: 'Divisi Makanan Bayi', desc: 'Meluncurkan CV Kusuma Food Indonesia yang berfokus pada nutrisi bayi.' },
+          m2: { title: 'Divisi Snack Modern Sehat', desc: 'Meluncurkan CV Kusuma Food Indonesia yang berfokus pada snack modern sehat.' },
           m3: { title: 'Pivot Industri', desc: 'Memperluas produksi ke solusi mi tingkat industri untuk B2B.' },
           m4: { title: 'Ekspansi Regional', desc: 'Ekspor internasional pertama dan kemitraan F&B khusus.' },
           m5: { title: 'Pusat Inovasi', desc: 'Membangun kantor pusat saat ini dengan fasilitas R&D tercanggih.' }
@@ -497,7 +619,7 @@ const resources = {
       },
       catalog: {
         title: 'Katalog Produk Lengkap',
-        subtitle: 'Jelajahi rangkaian lengkap nutrisi premium dan solusi kuliner kami, dari camilan bayi organik hingga produk mi tingkat industri.',
+        subtitle: 'Jelajahi rangkaian lengkap nutrisi premium dan solusi kuliner kami, dari snack modern sehat hingga produk mi tingkat industri.',
         searchPlaceholder: 'Cari produk...',
         filterLabel: 'Filter:',
         noProducts: {
@@ -517,13 +639,14 @@ const resources = {
       products: {
         categories: {
           all: 'Semua',
-          baby: 'Makanan Bayi',
+          baby: 'Snack Modern Sehat',
           culinary: 'Kuliner'
         },
         'baby-snacks': {
-          name: 'Camilan Bayi & Balita',
-          title: 'Seri Organik Nutri-Bites',
-          description: 'Seri Nutri-Bites kami dibuat dengan cermat untuk tahap perkembangan yang paling sensitif. Kami mengutamakan label bersih, bahan organik, dan nol pengawet untuk memastikan si kecil mendapatkan nutrisi terbaik.',
+                    testimonials: ['Snack modern sehat Kusuma benar-benar luar biasa. Profil bahannya sangat bersih, dan teksturnya sempurna untuk perkembangan makan mandiri anak.', 'Anak balita saya sangat menyukai ini! Saya merasa jauh lebih tenang mengetahui tidak ada tambahan gula atau bahan buatan. Sangat direkomendasikan.'],
+          name: 'Snack Modern Sehat',
+          title: 'Seri Snack Modern Sehat',
+          description: 'Seri Snack Modern Sehat kami dibuat dengan cermat untuk tahap perkembangan yang paling sensitif. Kami mengutamakan label bersih, bahan organik, dan nol pengawet untuk memastikan anak-anak mendapatkan nutrisi terbaik.',
           ingredients: [
             'Beras Merah Organik',
             'Ubi Manis Organik',
@@ -549,8 +672,9 @@ const resources = {
           ]
         },
         'culinary-noodles': {
+                    testimonials: ['Konsistensi adalah segalanya di restoran berkapasitas tinggi. Mi Kusuma memberikan tekstur sempurna yang sama setiap saat. Kontrol kualitas yang luar biasa.', 'Karakteristik penyerapan kaldu dari mi ini lebih unggul dari merek industri mana pun yang pernah saya uji. Harus dimiliki oleh kedai ramen profesional.'],
           name: 'Produk Mi Kuliner',
-          title: 'Ramen Kriya & Mi Telur Khas',
+          title: 'Produk Mi Kuliner',
           description: 'Dirancang untuk lingkungan dapur profesional yang menuntut, mi kami memberikan gigitan yang konsisten, retensi kaldu yang sangat baik, dan stabilitas panas yang tinggi. Kami menggunakan campuran tepung premium untuk mencapai "koshi" (kekenyalan) yang sempurna.',
           ingredients: [
             'Tepung Gandum Protein Tinggi Premium',
@@ -575,8 +699,9 @@ const resources = {
           ]
         },
         'city-mie-ketoprak': {
+                    testimonials: ['Keseimbangan saus kacang dengan gigitan mi alkali adalah kelas master. Ini menghormati akar Jakarta sekaligus memenuhi standar Tokyo. Benar-benar kreasi yang luar biasa.', 'Kreasi berani yang benar-benar berhasil. City Mie Ketoprak telah mendefinisikan ulang rasa makanan \'industri\'. Ini adalah seni kuliner tingkat tinggi dalam format yang dapat diskalakan.'],
           name: 'City Mie Ketoprak',
-          title: 'Terlaris: City Mie Ketoprak Fusion',
+          title: 'Terlaris: City Mie Ketoprak',
           description: 'Produk terlaris nomor 1 kami. City Mie Ketoprak adalah perpaduan revolusioner yang menyatukan rasa tradisional Ketoprak Jakarta yang kaya dengan tekstur mi gaya Jepang artisanal yang halus. Disetujui dan sangat direkomendasikan oleh pakar kuliner elit.',
           ingredients: [
             'Mi Gandum Semi-Tebal Artisanal',
@@ -618,6 +743,13 @@ const resources = {
         namePlaceholder: 'mis. Sarah Miller',
         submitReview: 'Kirim Ulasan',
         verified: 'Terverifikasi',
+        reviewsLabel: '(24 ulasan)',
+        verifiedLabel: 'Mitra Terverifikasi',
+        reviewsList: [
+          { name: "Dr. Amanda Wick", date: "2 hari yang lalu", rating: 5, comment: "Sebagai dokter anak, saya sangat pemilih soal camilan. Komitmen Kusuma Food terhadap rendah natrium dan bahan organik adalah yang terdepan di industri. Anak-anak saya sendiri sangat menyukai teksturnya!", verified: true },
+          { name: "Liam Henderson", date: "1 minggu yang lalu", rating: 5, comment: "Ketepatan dalam proses produksi mereka sangat jelas. Setiap kemasan memberikan rasa yang konsisten dan nilai gizi yang tinggi. Sangat direkomendasikan untuk orang tua yang sibuk.", verified: true },
+          { name: "Sophie Chen", date: "2 minggu yang lalu", rating: 4, comment: "Sangat terkesan dengan kualitas kemasan dan pengiriman yang cepat. Daftar komposisinya bersih, yang merupakan prioritas utama saya.", verified: false }
+        ],
         showMore: 'Lihat Lebih Banyak Ulasan',
         nutritionalFacts: 'Fakta Nutrisi',
         dailyValueNote: '* Angka kecukupan gizi harian dapat bervariasi berdasarkan kebutuhan individu Anda.',
@@ -653,7 +785,7 @@ const resources = {
           placeholderMessage: 'Ceritakan kepada kami tentang proyek atau pertanyaan Anda...',
           types: {
             industrial: 'Kemitraan Industri',
-            baby: 'Distribusi Makanan Bayi',
+            baby: 'Distribusi Snack Modern Sehat',
             media: 'Media & PR',
             career: 'Pertanyaan Karir'
           },
@@ -666,6 +798,100 @@ const resources = {
           schedule: 'Jadwalkan Tur'
         }
       },
+      industryPage: {
+        hero: {
+          tag: 'Dampak Industri Global',
+          title: 'Menggerakkan',
+          titleSpan: 'Rantai Pasok Pangan Global.',
+          subtitle: 'Kusuma Food beroperasi pada titik temu antara efisiensi volume tinggi dan standar keselamatan yang ketat, berfungsi sebagai mesin utama untuk layanan makanan regional dan internasional.'
+        },
+        stats: {
+          s1: { label: 'Output Harian', value: '50+ Ton' },
+          s2: { label: 'Pasar Ekspor', value: '12 Negara' },
+          s3: { label: 'Mitra B2B', value: '200+' },
+          s4: { label: 'Tingkat Lulus Kualitas', value: '99.9%' }
+        },
+        manufacturing: {
+          tag: 'Manufaktur Maju',
+          title: 'Logika Produksi Terukur',
+          desc: 'Fasilitas kami mewakili puncak rekayasa pangan modern. Kami menggunakan jalur produksi otomatis yang memastikan konsistensi dalam setiap batch, baik itu camilan organik untuk bayi maupun mi gaya artisanal untuk kedai ramen bervolume tinggi.',
+          certs: [
+            'Bersertifikat ISO 22000',
+            'Standar Keamanan HACCP',
+            'Sistem Jaminan Halal',
+            'GMP (Praktik Manufaktur yang Baik)'
+          ]
+        },
+        logistics: {
+          title: 'Pusat Distribusi Global',
+          l1: { title: 'Logistik Rantai Dingin', desc: 'Dilengkapi dengan pemantauan suhu tercanggih untuk memastikan integritas tekstur dari pabrik ke dapur.' },
+          l2: { title: 'Jaringan Domestik', desc: 'Jaringan distribusi luas yang mencakup seluruh distrik industri utama dan pusat kuliner.' },
+          l3: { title: 'Respon Cepat', desc: 'Sistem pengiriman tepat waktu yang dirancang untuk lingkungan F&B profesional yang serba cepat.' }
+        },
+        rd: {
+          innovation: {
+            title: 'Inovasi & R&D',
+            desc: 'Ilmuwan pangan kami terus menganalisis retensi kelembapan, pengikatan protein, dan pengalaman sensorik. Ini memastikan mi industri kami tetap \'al dente\' bahkan dalam skenario transportasi suhu tinggi.',
+            f1: 'Rekayasa Tekstur',
+            f2: 'Enkapsulasi Rasa'
+          },
+          sustainability: {
+            title: 'Komitmen Keberlanjutan',
+            desc: 'Kami sedang mentransisikan pabrik kami ke sistem hibrida-surya dan mengimplementasikan putaran sirkular tanpa limbah untuk produk sampingan pemrosesan gandum kami.',
+            s1: 'Jejak Karbon',
+            s2: 'Sumber Organik'
+          }
+        },
+        cta: {
+          title: 'Tingkatkan Bisnis Makanan Anda.',
+          viewPortfolio: 'Lihat Portofolio Produk',
+          inquire: 'Pertanyaan untuk Kemitraan'
+        }
+      },
+      careersPage: {
+        jobs: [
+          { id: 1, title: "Ilmuwan Pangan (R&D)", type: "Penuh Waktu", location: "Kantor Pusat Jakarta / Laboratorium", desc: "Pimpin lab penelitian sensorik kami untuk mengembangkan camilan 'Standar-Bayi' generasi berikutnya dan profil mi industri. Membutuhkan latar belakang di bidang teknik pangan.", department: "R&D", requirements: ["Magister Ilmu Pangan", "3+ tahun pengalaman pengembangan produk", "Keahlian dalam analisis sensorik"] },
+          { id: 2, title: "Manajer Operasional", type: "Penuh Waktu", location: "Kantor Pusat Jakarta / Pabrik", desc: "Awasi logistik rantai pasokan global dan efisiensi manufaktur di fasilitas produksi utama kami. Mendorong peningkatan skala lini industri B2B kami.", department: "Operasional", requirements: ["Gelar Manajemen Operasional", "Keahlian rantai pasokan", "Pengalaman dengan ISO/HACCP"] },
+          { id: 3, title: "Spesialis Pemasaran", type: "Hibrida", location: "Jakarta / Jarak Jauh", desc: "Dorong posisi merek untuk lini nutrisi bayi kami dan kelola kemitraan strategis dengan konsultan F&B regional.", department: "Pemasaran", requirements: ["Pengalaman manajemen merek", "Keahlian pemasaran digital", "Keterampilan komunikasi yang kuat"] }
+        ],
+        hero: {
+          title: 'Bangun Masa Depan',
+          titleSpan: 'Nutrisi Berkelanjutan.',
+          subtitle: 'Bergabunglah dengan tim di mana rekayasa industri bertemu dengan seni kuliner artisanal. Kami mencari pemikir, pembuat, dan inovator.'
+        },
+        culture: {
+          title: 'Budaya Kami',
+          subtitle: 'Di Kusuma Food, kami menumbuhkan lingkungan dengan transparansi radikal, rasa ingin tahu ilmiah, dan hasrat kuliner.',
+          c1: { title: 'Mengutamakan Inovasi', desc: 'Kami mendorong eksperimen \'aman untuk gagal\' di laboratorium kami untuk menembus batas tekstur dan rasa.' },
+          c2: { title: 'Inklusi Radikal', desc: 'Ide hebat bisa datang dari departemen mana saja. Kami mempertahankan struktur datar untuk mempromosikan dialog terbuka.' },
+          c3: { title: 'Digerakkan Tujuan', desc: 'Segala sesuatu yang kami bangun mendukung kesehatan gizi global, dari anak usia dini hingga dapur industri.' }
+        },
+        openings: {
+          tag: 'Pusat Peluang',
+          title: 'Posisi Terbuka',
+          searchPlaceholder: 'Cari posisi...',
+          applyNow: 'Lamar Sekarang',
+          noMatch: 'Tidak ada posisi yang cocok ditemukan',
+          noMatchDesc: 'Coba sesuaikan kriteria pencarian Anda atau bergabung dengan talent pool kami untuk pembaruan mendatang.',
+          clearSearch: 'Hapus Pencarian',
+          noneFit: 'Tidak ada yang cocok?',
+          poolDesc: 'Kami selalu mencari talenta luar biasa untuk bergabung dengan revolusi nutrisi industri kami. Bergabunglah dengan talent pool kami untuk diberi tahu tentang lowongan baru.',
+          joinPool: 'Bergabung dengan Talent Pool'
+        },
+        benefits: {
+          title: 'Lebih dari Sekadar Gaji',
+          items: [
+            'Cakupan Kesehatan & Kesejahteraan Komprehensif',
+            'Tunjangan Pengembangan Profesional & Pendidikan',
+            'Akses Dapur Uji Tercanggih',
+            'Jam Kerja Fleksibel & Model Hibrida',
+            'Retret Inovasi Tim Tahunan'
+          ],
+          quote: '"Bekerja di sini seperti berada di dalam roket kuliner."',
+          quoteAuthor: '- Insinyur Produk Senior, Departemen R&D',
+          meetTeam: 'Temui Tim Kepemimpinan'
+        }
+      },
       businessUnitsPage: {
         hero: {
           title: 'Spesialisasi Utama Kami',
@@ -673,9 +899,9 @@ const resources = {
         },
         units: {
           infant: {
-            title: 'Divisi Nutrisi Bayi',
+            title: 'Divisi Snack Modern Sehat',
             subtitle: 'Pengembangan Mengutamakan Keamanan',
-            desc: 'CV Kusuma Food Indonesia berspesialisasi dalam pembuatan camilan organik padat nutrisi untuk bayi dan balita. Pendekatan kami setingkat medis, memastikan setiap gigitan mendukung tonggak pertumbuhan yang sehat.',
+            desc: 'CV Kusuma Food Indonesia berspesialisasi dalam pembuatan snack modern sehat organik padat nutrisi. Pendekatan kami setingkat medis, memastikan setiap gigitan mendukung tonggak pertumbuhan yang sehat.',
             f1: { title: 'Sumber Organik', desc: '100% biji-bijian dan buah-buahan bebas pestisida.' },
             f2: { title: 'Nol Kontaminan', desc: 'Lini manufaktur ruang bersih khusus.' },
             f3: { title: 'Dukungan Neuro', desc: 'Formula yang diperkaya dengan DHA dan Zat Besi.' }
@@ -700,7 +926,7 @@ const resources = {
         },
         synergy: {
           title: 'Sinergi Lintas Unit',
-          desc: 'Meskipun unit kami melayani audiens yang sangat berbeda, mereka berbagi inti R&D yang sama. Protokol keamanan yang kami kembangkan untuk makanan bayi menginformasikan penanganan industri kami, sementara inovasi kuliner di divisi mi kami memungkinkan kami untuk menciptakan camilan alami yang lebih lezat bagi anak-anak.',
+          desc: 'Meskipun unit kami melayani audiens yang sangat berbeda, mereka berbagi inti R&D yang sama. Protokol keamanan yang kami kembangkan untuk snack modern sehat menginformasikan penanganan industri kami, sementara inovasi kuliner di divisi mi kami memungkinkan kami untuk menciptakan camilan alami yang lebih lezat bagi anak-anak.',
           storyBtn: 'Kisah Manufaktur Kami',
           b2bBtn: 'Pertanyaan B2B'
         }

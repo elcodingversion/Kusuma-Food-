@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { 
   ArrowRight, 
   ChevronRight, 
-  Baby, 
+  Leaf, 
   Utensils, 
   CheckCircle2, 
   Mail, 
@@ -122,7 +122,7 @@ const BusinessUnits = () => {
               className="group h-full bg-surface-container-lowest p-8 md:p-12 rounded-2xl soft-shadow border border-transparent hover:border-gray-200 transition-all cursor-pointer"
             >
               <div className="w-14 h-14 md:w-16 md:h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 md:mb-8 border border-primary/20">
-                <Baby size={28} className="text-primary md:w-8 md:h-8" />
+                <Leaf size={28} className="text-primary md:w-8 md:h-8" />
               </div>
               <h3 className="text-xl md:text-2xl font-bold text-on-background mb-4">{t('home.business.baby.title')}</h3>
               <p className="text-sm md:text-base text-secondary mb-6 leading-relaxed">
@@ -188,8 +188,8 @@ const IndustryRole = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <div className="text-[10px] font-bold text-brand-red uppercase tracking-[0.2em] mb-4">Value Chain</div>
-          <h2 className="text-3xl md:text-[40px] font-black text-on-background tracking-tight">Our Strategic Industry Role</h2>
+          <div className="text-[10px] font-bold text-brand-red uppercase tracking-[0.2em] mb-4">{t('home.industryRole.tag')}</div>
+          <h2 className="text-3xl md:text-[40px] font-black text-on-background tracking-tight">{t('home.industryRole.title')}</h2>
         </motion.div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 relative">
           <div className="hidden md:block absolute top-[28px] left-0 w-full h-[2px] bg-gray-200/50 -z-0"></div>
@@ -244,7 +244,7 @@ const Portfolio = () => {
             <Link to="/product/culinary-noodles" className="group relative block overflow-hidden rounded-3xl h-[400px] md:h-[500px] shadow-lg">
               <img 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdswIh9BAm-0hHK4sNF6TUj-AfAjaZ5PgmfroKbJ8CZdfs5HNRgKjww61Ii1BeiStRrmw8rfmKYumJxqEJSx7l81nEFguaDy5kBv8aELATCU4SgLqYjFgGebmBE3T05uACYFCiuE6KpXQW66T-zEGYFr1CQMrlLvRYTPSimq3UwOHWkJjYoGu_wFOWtQyo4X1OsRi5Ddr5h97ctMbeHsqrCd7oUu6NOmgGJBa8rvru0rImy0R7hcPebSI1ULBA5oNbsHMhazbLWSU" 
+                src="https://i.pinimg.com/1200x/2d/f1/1a/2df11aa5a962ec15b5e51dbc7b5042fa.jpg" 
                 alt="Signature noodles"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-8 flex flex-col justify-end">
@@ -264,8 +264,8 @@ const Portfolio = () => {
             <Link to="/product/baby-snacks" className="group relative block overflow-hidden rounded-3xl h-[400px] md:h-[500px] shadow-lg">
               <img 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPWAbPivdPeegCQuEQKi4etCaiNWOh76rXUp7K0FE7FuPmI39AmjGY4Ol2nlZSWwgRL1bcggCG1x5dVrx-YIrYH8q0gkgDIeBRFMo_qHRlrJpvYRmZMF1o9s4rJ-MOROGH_wvhRtJiSekhCr6rZ8XrSxZgUPM2edWVORBWXCtR4G7GDDxeQIZW3mIcW1prE9ZPxvl1vYuln9zvqxUSkvEpJ6hbmrZ_MJTru0ywdFKF8KArFGmgSKK_yiyNW_y7QAox8qWf9-Xps00" 
-                alt="Nutri-Bites Series"
+                src="https://i.pinimg.com/1200x/c3/ba/8f/c3ba8ff721a07af6b1a102d758ddb49d.jpg" 
+                alt="Baby Food Series"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-8 flex flex-col justify-end">
                 <span className="bg-brand-red text-white text-[10px] px-3 py-1.5 rounded-lg uppercase tracking-widest mb-3 inline-block font-black w-fit">Infant Nutrition</span>
@@ -284,9 +284,7 @@ const Portfolio = () => {
             <Link to="/product/city-mie-ketoprak" className="group relative block overflow-hidden rounded-3xl h-[400px] md:h-[500px] shadow-lg">
               <img 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9cQplJ-uDXShtbxy3CMBtPkgBwqDfwgEiZPxm8ZjF23Hzmc36fzixqVrJeWc6Eai_aeAALIOTEanHUkQTXvxeTfrVr9X3RgoGKf1Fb48kaseyREvOBRg2eVl_uk1ZxoR_VqTqKtGxVzHgQAWLvAahkmGSUod0zw-Jt2GicKH3g61dtBn3jHHemE5dkfeAVWDk5s5UHhVw0peH_D-v-iu-h-kGQPlWhZujQyy3ZEuY_ugBsHd8AdiPtD2OrrCwGAtzdgPgttvh06E" 
-                alt="City Mie Ketoprak"
-              />
+                src="https://i.pinimg.com/1200x/32/a5/18/32a5186fa8d2c6a06390913c858112da.jpg"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-8 flex flex-col justify-end">
                 <div className="flex flex-col gap-2 mb-3">
                   <span className="bg-yellow-400 text-black text-[9px] px-2 py-0.5 rounded-full uppercase tracking-widest font-black w-fit shadow-sm">Retail Best Seller</span>

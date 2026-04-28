@@ -315,7 +315,7 @@ export default function ProductDetail() {
               <div className="flex items-center gap-2 bg-brand-red/5 px-4 py-2 rounded-full w-fit">
                   <Star className="fill-yellow-400 text-yellow-400" size={14} />
                   <span className="font-black text-sm">4.9 / 5.0</span>
-                  <span className="text-secondary text-[10px] px-1">(24 reviews)</span>
+                  <span className="text-secondary text-[10px] px-1">{t('productDetail.reviewsLabel')}</span>
               </div>
             </div>
 
@@ -370,29 +370,7 @@ export default function ProductDetail() {
 
               {/* Reviews List */}
               <div className="md:col-span-3 space-y-4 md:space-y-6">
-                {[
-                  {
-                    name: "Dr. Amanda Wick",
-                    date: "2 days ago",
-                    rating: 5,
-                    comment: "As a pediatrician, I'm extremely picky about baby snacks. Kusuma Food's commitment to low sodium and organic ingredients is industry-leading. My own kids love the texture!",
-                    verified: true
-                  },
-                  {
-                    name: "Liam Henderson",
-                    date: "1 week ago",
-                    rating: 5,
-                    comment: "The precision in their manufacturing is evident. Every pack delivers consistent taste and high nutritional value. Highly recommended for busy parents.",
-                    verified: true
-                  },
-                  {
-                    name: "Sophie Chen",
-                    date: "2 weeks ago",
-                    rating: 4,
-                    comment: "Really impressed with the packaging quality and the prompt delivery. The ingredients list is clean, which is my top priority.",
-                    verified: false
-                  }
-                ].map((review, i) => (
+                {(t('productDetail.reviewsList', { returnObjects: true }) as any[]).map((review, i) => (
                   <motion.div 
                     key={i}
                     initial={{ opacity: 0, x: 20 }}
@@ -412,7 +390,7 @@ export default function ProductDetail() {
                           <span className="font-bold text-sm text-on-background">{review.name}</span>
                           {review.verified && (
                             <span className="text-[10px] bg-green-50 text-green-600 px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
-                              <CheckCircle2 size={10} /> {t('productDetail.verified')}
+                              <CheckCircle2 size={10} /> {t('productDetail.verifiedLabel')}
                             </span>
                           )}
                         </div>
