@@ -117,7 +117,9 @@ const resources = {
           m2: { title: 'Modern Healthy Snack Division', desc: 'Launched CV Kusuma Food Indonesia focusing on modern healthy snacks.' },
           m3: { title: 'Industrial Pivot', desc: 'Expanded production to industrial-grade noodle solutions for B2B.' },
           m4: { title: 'Regional Expansion', desc: 'First international export and specialized F&B partnerships.' },
-          m5: { title: 'Innovation Hub', desc: 'Established current HQ with state-of-the-art R&D facilities.' }
+          m5: { title: 'Innovation Hub', desc: 'Established current HQ with state-of-the-art R&D facilities.' },
+          m6: { title: 'Global Automation', desc: 'Upgraded production lines with AI-driven manufacturing tech.' },
+          m7: { title: 'Sustainable Leadership', desc: 'Achieved zero-waste operations and expanded to 20+ countries.' }
         },
         leadership: {
           tag: 'Organizational Structure',
@@ -584,7 +586,9 @@ const resources = {
           m2: { title: 'Divisi Snack Modern Sehat', desc: 'Meluncurkan CV Kusuma Food Indonesia yang berfokus pada snack modern sehat.' },
           m3: { title: 'Pivot Industri', desc: 'Memperluas produksi ke solusi mi tingkat industri untuk B2B.' },
           m4: { title: 'Ekspansi Regional', desc: 'Ekspor internasional pertama dan kemitraan F&B khusus.' },
-          m5: { title: 'Pusat Inovasi', desc: 'Membangun kantor pusat saat ini dengan fasilitas R&D tercanggih.' }
+          m5: { title: 'Pusat Inovasi', desc: 'Membangun kantor pusat saat ini dengan fasilitas R&D tercanggih.' },
+          m6: { title: 'Otomatisasi Global', desc: 'Meningkatkan lini produksi dengan teknologi manufaktur berbasis AI.' },
+          m7: { title: 'Kepemimpinan Berkelanjutan', desc: 'Mencapai operasi tanpa limbah dan berekspansi ke lebih dari 20 negara.' }
         },
         leadership: {
           tag: 'Struktur Organisasi',

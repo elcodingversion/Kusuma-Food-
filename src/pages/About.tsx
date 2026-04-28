@@ -24,8 +24,10 @@ export default function About() {
     { year: "2014", title: t('aboutPage.milestones.m1.title'), desc: t('aboutPage.milestones.m1.desc') },
     { year: "2016", title: t('aboutPage.milestones.m2.title'), desc: t('aboutPage.milestones.m2.desc') },
     { year: "2019", title: t('aboutPage.milestones.m3.title'), desc: t('aboutPage.milestones.m3.desc') },
-    { year: "2021", title: t('aboutPage.milestones.m4.title'), desc: t('aboutPage.milestones.m4.desc') },
-    { year: "2024", title: t('aboutPage.milestones.m5.title'), desc: t('aboutPage.milestones.m5.desc') }
+    { year: "2023", title: t('aboutPage.milestones.m4.title'), desc: t('aboutPage.milestones.m4.desc') },
+    { year: "2024", title: t('aboutPage.milestones.m5.title'), desc: t('aboutPage.milestones.m5.desc') },
+    { year: "2025", title: t('aboutPage.milestones.m6.title'), desc: t('aboutPage.milestones.m6.desc') },
+    { year: "2026", title: t('aboutPage.milestones.m7.title'), desc: t('aboutPage.milestones.m7.desc') }
   ];
 
   const leadership = [
